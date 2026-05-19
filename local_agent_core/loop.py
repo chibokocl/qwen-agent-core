@@ -18,7 +18,7 @@ from .session_store import Session
 from .tool_registry import ToolRegistry
 from .tool_result import execute_tool, inject_orphaned_tool_results
 
-logger = logging.getLogger("qwen_agent.loop")
+logger = logging.getLogger("local_agent.loop")
 
 
 def run_loop(

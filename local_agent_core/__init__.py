@@ -1,9 +1,10 @@
 """
-qwen_agent_core — Standalone agentic framework for Qwen3-8B
+local_agent_core — Standalone agentic framework for local LLMs via Ollama
+Optimised for Qwen3-8B but compatible with any OpenAI-compatible endpoint.
 Built from Claude Code's architectural patterns.
 
 Quick start:
-    from qwen_agent_core import AgentSession, GuardTripped
+    from local_agent_core import AgentSession, GuardTripped
 
     agent = AgentSession(system_prompt="You are a helpful assistant.")
 

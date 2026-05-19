@@ -37,7 +37,7 @@ jobs:
 
     environment:
       name: pypi
-      url: https://pypi.org/p/qwen-agent-core
+      url: https://pypi.org/p/local-agent-core
 
     permissions:
       id-token: write   # required for OIDC trusted publisher
@@ -54,8 +54,8 @@ jobs:
         # No API token needed — uses OIDC trusted publisher.
         # Set up at: https://pypi.org/manage/account/publishing/
         # Publisher config:
-        #   PyPI project name:  qwen-agent-core
+        #   PyPI project name:  local-agent-core
         #   GitHub owner:       YOUR_GITHUB_USERNAME
-        #   GitHub repo:        qwen-agent-core
+        #   GitHub repo:        local-agent-core
         #   Workflow filename:  publish.yml
         #   Environment name:   pypi

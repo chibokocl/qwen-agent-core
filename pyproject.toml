@@ -3,9 +3,9 @@ requires = ["setuptools>=61", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "qwen-agent-core"
+name = "local-agent-core"
 version = "0.1.0"
-description = "Standalone agentic framework for Qwen3-8B via Ollama — reliable tool calling, session persistence, and loop guards"
+description = "Standalone agentic framework for local LLMs via Ollama — reliable tool calling, session persistence, and loop guards"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"
@@ -13,8 +13,8 @@ dependencies = [
     "httpx>=0.27",
 ]
 keywords = [
-    "qwen", "qwen3", "ollama", "agent", "llm", "tool-calling",
-    "agentic", "openai", "local-llm", "flask"
+    "ollama", "agent", "llm", "tool-calling", "local-llm",
+    "agentic", "openai-compatible", "qwen", "flask"
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -29,17 +29,17 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/chibokocl/qwen-agent-core"
-Repository = "https://github.com/chibokocl/qwen-agent-core"
-"Bug Tracker" = "https://github.com/chibokocl/qwen-agent-core/issues"
-Changelog = "https://github.com/chibokocl/qwen-agent-core/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/chibokocl/local-agent-core"
+Repository = "https://github.com/chibokocl/local-agent-core"
+"Bug Tracker" = "https://github.com/chibokocl/local-agent-core/issues"
+Changelog = "https://github.com/chibokocl/local-agent-core/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["qwen_agent_core*"]
+include = ["local_agent_core*"]
 
 [tool.setuptools.package-data]
-qwen_agent_core = ["py.typed"]
+local_agent_core = ["py.typed"]
 
 [project.optional-dependencies]
 dev = [

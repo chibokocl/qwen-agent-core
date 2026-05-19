@@ -13,7 +13,7 @@ Requires:
 import sys
 import json
 
-from qwen_agent_core import AgentSession, GuardTripped
+from local_agent_core import AgentSession, GuardTripped
 
 # ── Test 1: Basic chat (no tools) ─────────────────────────────────────────────
 print("\n" + "="*60)

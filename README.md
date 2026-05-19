@@ -1,6 +1,6 @@
-# qwen-agent-core
+# local-agent-core
 
-[![PyPI version](https://badge.fury.io/py/qwen-agent-core.svg)](https://pypi.org/project/qwen-agent-core/)
+[![PyPI version](https://badge.fury.io/py/local-agent-core.svg)](https://pypi.org/project/local-agent-core/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
@@ -19,7 +19,7 @@ Architecture is borrowed from Claude Code's `QueryEngine.ts`, `query.ts`, `Task.
 ## Install
 
 ```bash
-pip install qwen-agent-core
+pip install local-agent-core
 ```
 
 **Prerequisites:** Ollama must be running locally with Qwen3:8b pulled.
@@ -34,7 +34,7 @@ ollama pull qwen3:8b  # first time only
 ## Quick Start
 
 ```python
-from qwen_agent_core import AgentSession, GuardTripped
+from local_agent_core import AgentSession, GuardTripped
 
 agent = AgentSession(system_prompt="You are a helpful assistant.")
 
@@ -60,7 +60,7 @@ response2 = agent.chat("Double that.")      # history preserved automatically
 
 ```python
 from flask import Flask, request, jsonify
-from qwen_agent_core import AgentSession, GuardTripped, DiskSessionStore
+from local_agent_core import AgentSession, GuardTripped, DiskSessionStore
 
 app = Flask(__name__)
 store = DiskSessionStore("/var/data/sessions")
@@ -154,7 +154,7 @@ LoopGuards(
 **Catching guard trips:**
 
 ```python
-from qwen_agent_core import GuardTripped
+from local_agent_core import GuardTripped
 
 try:
     response = agent.chat(user_input)
@@ -168,7 +168,7 @@ except GuardTripped as g:
 ### Session Stores
 
 ```python
-from qwen_agent_core import InMemorySessionStore, DiskSessionStore
+from local_agent_core import InMemorySessionStore, DiskSessionStore
 
 # In-memory (default) — fast, resets on process restart
 store = InMemorySessionStore()
@@ -221,7 +221,7 @@ Both add abstraction layers that hide the `finish_reason` state machine and make
 Tests run against a live Ollama instance (not mocked — that is intentional).
 
 ```bash
-pip install qwen-agent-core
+pip install local-agent-core
 ollama serve && ollama pull qwen3:8b
 python -m pytest tests/ -v
 ```

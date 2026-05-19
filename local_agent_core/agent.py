@@ -13,7 +13,7 @@ from .ollama_client import OllamaClient, DEFAULT_MODEL, OLLAMA_BASE_URL
 from .session_store import Session, InMemorySessionStore, DiskSessionStore
 from .tool_registry import ToolRegistry, ToolDef
 
-logger = logging.getLogger("qwen_agent.agent")
+logger = logging.getLogger("local_agent.agent")
 
 
 class AgentSession:
